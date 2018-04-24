@@ -1,1 +1,1 @@
-Welcome to the streamingphish wiki!
+See the links in the menu on the right-hand side for instructions on using StreamingPhish.
