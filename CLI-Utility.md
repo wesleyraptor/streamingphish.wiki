@@ -1,3 +1,8 @@
+### Table of Contents
+- [CLI Utility](#cli-utility)
+  - [Running against CertStream](#running-against-certstream)
+  - [Running in Manual Mode](#running-in-manual-mode)
+
 # CLI Utility
 
 Invoke the CLI utility with the following command:
