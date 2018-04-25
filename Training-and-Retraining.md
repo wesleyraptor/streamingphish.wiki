@@ -90,7 +90,7 @@ The `training_data` folder is bind-mounted to the host, so updating any of the d
 
 ### Feature Extraction Changes
 
-Making changes to the feature extraction code (i.e. anything in `cli/streamingphish/streamingphish/features.py`) will require rebuilding the `cli` container, then selecting option 4 in the main menu. The good news is that as aforementioned, previous classifiers are not lost because they get persisted to the `db` container.
+Making changes to the feature extraction code (i.e. anything in `cli/streamingphish/streamingphish/features.py`) will require rebuilding the `cli` container, then selecting option 4 in the main menu. The good news is that as aforementioned, previous classifiers are not lost because they get persisted to the `db` container. Trained classifiers will only be lost if the `db` container goes down. 
 
 By default, features are extracted for any method in `cli/streamingphish/streamingphish/features.py` that starts with `_fe_`. Removing, adding, or updating these methods will warrant a retrain. Each method returns a dictionary and is well-documented on what they do. The initial methods for extracting features are as follows:
 
@@ -105,3 +105,10 @@ By default, features are extracted for any method in `cli/streamingphish/streami
     def _fe_number_of_periods(sample)
 ```
 
+Rebuilding the `cli` container after modifying `cli/streamingphish/streamingphish/features.py` can be done with the following command:
+
+```
+ sudo docker-compose up -d --build
+```
+
+The db and notebook containers should remain unchanged, whereas the cli container should be rebuilt.
