@@ -3,8 +3,6 @@ Wiki pages for specific topics are as follows:
 - [Setup and Install](https://github.com/wesleyraptor/streamingphish/wiki/Setup-and-Install)
 - [Jupyter Notebook](https://github.com/wesleyraptor/streamingphish/wiki/Jupyter-Notebook)
 - [CLI Utility](https://github.com/wesleyraptor/streamingphish/wiki/CLI-Utility)
-  - [Training and Retraining Classifiers](https://github.com/wesleyraptor/streamingphish/wiki/Training-and-Retraining)
-  - [Classifier Management](https://github.com/wesleyraptor/streamingphish/wiki/Classifier-Management)
 
 ## General Implementation Information
 
