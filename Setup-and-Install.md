@@ -13,7 +13,7 @@ The BASH script **install_streamingphish.sh** performs automatic installation on
 - Debian 9.4
 - Fedora 27
 
-DigitalOcean droplets, AWS instances, or other cloud-based VMs with at least 2GBs of RAM should do the trick.
+DigitalOcean droplets, AWS instances, or other cloud-based VMs with at least 2GBs of RAM should do the trick. The system exhausts almost 2GBs of RAM when training a classifier, so perhaps run on a system with 4GBs of RAM to be safe. You'll know the system ran out of memory if the container dies in the middle of computing features during training. 
 
 # Installation
 
