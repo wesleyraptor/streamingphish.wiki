@@ -1,3 +1,5 @@
+Wiki pages for specific topics are as follows:
+
 - [Setup and Install](https://github.com/wesleyraptor/streamingphish/wiki/Setup-and-Install)
 - [Jupyter Notebook](https://github.com/wesleyraptor/streamingphish/wiki/Jupyter-Notebook)
 - [CLI Utility](https://github.com/wesleyraptor/streamingphish/wiki/CLI-Utility)
@@ -5,6 +7,18 @@
   - [Classifier Management](https://github.com/wesleyraptor/streamingphish/wiki/Classifier-Management)
 
 ## General Implementation Information
+
+### Checking Container State
+
+```
+ sudo docker-compose ps
+```
+ 
+### Stopping Containers
+ 
+```
+ sudo docker-compose down
+```
 
 ### Configuration
 
@@ -59,7 +73,7 @@ The list of phishing domains used for training are in the `training_data/malicio
 
 ### Phishing Predictions from Certstream
 
-Fully-qualified domain names (FQDNs) predicted as phishing will be written to a bind-mounted folder named `predictions/`. Log files will be generated in this folder based on the scoring thresholds defined in `cli/config/config.yaml`. The score produced by the classifier when evaluating a host will always be between 0 and 1 (1 == phishing, 0 == benign). FQDNs with higher scores are more likely to be phishing. The default thresholds are as follows:
+Fully-qualified domain names (FQDNs) predicted as phishing will be written to a bind-mounted folder named `predictions/`. Log files will be generated in this folder based on the scoring thresholds defined in `cli/config/config.yaml`. The score produced by the classifier when evaluating a fully-qualified domain name will always be between 0 and 1 (1 == phishing, 0 == benign). FQDNs with higher scores are more likely to be phishing. The default thresholds are as follows:
   - "High" threshold is 0.90 and above
   - "Suspicious" threshold is between 0.90 and 0.75
   - "Low" threshold is between 0.75 and 0.60
