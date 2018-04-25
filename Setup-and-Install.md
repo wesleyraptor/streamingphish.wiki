@@ -1,3 +1,9 @@
+### Table of Contents
+[Prerequisites](#prerequisites)
+[Installation](#installation)
+  - [Linux](#linux)
+  - [Windows or Mac OSX](#windows-or-mac-osx)
+
 # Prerequisites
 
 The BASH script **install_streamingphish.sh** performs automatic installation on any Linux platform officially supported by Docker CE. It's been tested against the following images from [DigitalOcean](https://www.digitalocean.com/) with no issues:
@@ -59,4 +65,4 @@ Installation on other platforms works if docker and docker-compose are already i
 
 ```
  sudo docker-compose up -d
- ```
+```
