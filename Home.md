@@ -1,5 +1,13 @@
-Wiki pages for specific topics are as follows:
+### Table of Contents
+- [Subpages](#subpages)
+- [General Implementation Information](#general-implementation-information)
+  - [Checking Container State](#checking-container-state)
+  - [Stopping Containers](#stopping-containers)
+  - [Configuration](#configuration)
+  - [Training Data](#training-data)
+  - [Phishing Predictions from CertStream](#phishing-predictions-from-certstream)
 
+## Subpages
 - [Setup and Install](https://github.com/wesleyraptor/streamingphish/wiki/Setup-and-Install)
 - [Jupyter Notebook](https://github.com/wesleyraptor/streamingphish/wiki/Jupyter-Notebook)
 - [CLI Utility](https://github.com/wesleyraptor/streamingphish/wiki/CLI-Utility)
@@ -76,4 +84,4 @@ Fully-qualified domain names (FQDNs) predicted as phishing will be written to a 
   - "Suspicious" threshold is between 0.90 and 0.75
   - "Low" threshold is between 0.75 and 0.60
 
-  Any FQDN with a score of 0.60 or lower will not be logged.
+Any FQDN with a score of 0.60 or lower will not be logged.
