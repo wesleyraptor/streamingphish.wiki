@@ -147,7 +147,7 @@ Please enter the name of the classifier you want accuracy metrics from: sample_c
 }
 ```
 
-## Change Active Classifier
+## Changing the Active Classifier
 
 Select option 3 to change the active classifier if more than one classifiers are available in the database:
 
