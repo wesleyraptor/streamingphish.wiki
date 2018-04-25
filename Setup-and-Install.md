@@ -1,6 +1,6 @@
 ### Table of Contents
-[Prerequisites](#prerequisites)
-[Installation](#installation)
+- [Prerequisites](#prerequisites)
+- [Installation](#installation)
   - [Linux](#linux)
   - [Windows or Mac OSX](#windows-or-mac-osx)
 
