@@ -1,16 +1,29 @@
 ### Table of Contents
-- [Subpages](#subpages)
+
+- [Setup and Install](https://github.com/wesleyraptor/streamingphish/wiki/Setup-and-Install)
+  - [Prerequisites](https://github.com/wesleyraptor/streamingphish/wiki/Setup-and-Install#prerequisites)
+  - [Installation](https://github.com/wesleyraptor/streamingphish/wiki/Setup-and-Install#installation)
+    - [Linux](https://github.com/wesleyraptor/streamingphish/wiki/Setup-and-Install#linux)
+    - [Windows or Mac OSX](https://github.com/wesleyraptor/streamingphish/wiki/Setup-and-Install#windows-or-mac-osx)
+- [Jupyter Notebook](https://github.com/wesleyraptor/streamingphish/wiki/Jupyter-Notebook)
+- [CLI Utility](https://github.com/wesleyraptor/streamingphish/wiki/CLI-Utility)
+  - [Running against CertStream](https://github.com/wesleyraptor/streamingphish/wiki/CLI-Utility#running-against-certstream)
+  - [Running in Manual Mode](https://github.com/wesleyraptor/streamingphish/wiki/CLI-Utility#running-in-manual-mode)
+  - [Classifier Management](https://github.com/wesleyraptor/streamingphish/wiki/CLI-Utility#classifier-management)
+    - [Accuracy Metrics - All Trained Classifiers](https://github.com/wesleyraptor/streamingphish/wiki/CLI-Utility#accuracy-metrics---all-trained-classifiers)
+    - [Accuracy Metrics - Single Classifier](https://github.com/wesleyraptor/streamingphish/wiki/CLI-Utility#accuracy-metrics---single-classifier)
+    - [Changing the Active Classifier](https://github.com/wesleyraptor/streamingphish/wiki/CLI-Utility#changing-the-active-classifier)
+    - [Deleting a Classifier](https://github.com/wesleyraptor/streamingphish/wiki/CLI-Utility#deleting-a-classifier)
+  - [Training a Classifier](https://github.com/wesleyraptor/streamingphish/wiki/CLI-Utility#training-a-classifier)
+    - [Retraining a Classifier](https://github.com/wesleyraptor/streamingphish/wiki/CLI-Utility#retraining-a-classifier)
+      - [Keyword and Training Data Changes](https://github.com/wesleyraptor/streamingphish/wiki/CLI-Utility#keyword-and-training-data-changes)
+      - [Feature Extraction Changes](https://github.com/wesleyraptor/streamingphish/wiki/CLI-Utility#feature-extraction-changes)
 - [General Implementation Information](#general-implementation-information)
   - [Checking Container State](#checking-container-state)
   - [Stopping Containers](#stopping-containers)
   - [Configuration](#configuration)
   - [Training Data](#training-data)
   - [Phishing Predictions from CertStream](#phishing-predictions-from-certstream)
-
-## Subpages
-- [Setup and Install](https://github.com/wesleyraptor/streamingphish/wiki/Setup-and-Install)
-- [Jupyter Notebook](https://github.com/wesleyraptor/streamingphish/wiki/Jupyter-Notebook)
-- [CLI Utility](https://github.com/wesleyraptor/streamingphish/wiki/CLI-Utility)
 
 ## General Implementation Information
 
