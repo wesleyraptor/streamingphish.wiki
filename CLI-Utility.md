@@ -2,6 +2,11 @@
 - [CLI Utility](#cli-utility)
   - [Running against CertStream](#running-against-certstream)
   - [Running in Manual Mode](#running-in-manual-mode)
+  - [Classifier Management](#classifier-management)
+  - [Training a Classifier](#training-a-classifier)
+    - [Retraining a Classifier](#retraining-a-classifier)
+      - [Training Data and Keyword Changes](#training-data-and-keyword-changes)
+      - [Feature Extraction Changes](#feature-extraction-changes)
 
 # CLI Utility
 
@@ -172,7 +177,7 @@ Training a new classifier might be necessary for several reasons:
 - Updating the keywords, brands, or TLDs in the training_data folder.
 - Updating the training sets - perhaps correcting false positives from running against the Certificate Transparency log network.
 
-#### Keyword / Training Data Changes
+#### Keyword and Training Data Changes
 
 The `training_data` folder is bind-mounted to the host, so updating any of the data in the training_data folder doesn't require rebuilding the `cli` container in order to do a retrain. Select option 4 in the main menu to train another classifier, give it a unique name, and activate it. The new classifier, along with any previously trained classifiers, are persisted to the `database` container.
 
