@@ -5,7 +5,7 @@
   - [Classifier Management](#classifier-management)
   - [Training a Classifier](#training-a-classifier)
     - [Retraining a Classifier](#retraining-a-classifier)
-      - [Training Data and Keyword Changes](#training-data-and-keyword-changes)
+      - [Keyword and Training Data Changes](#keyword-and-training-data-changes)
       - [Feature Extraction Changes](#feature-extraction-changes)
 
 # CLI Utility
